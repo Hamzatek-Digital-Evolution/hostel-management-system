@@ -1,8 +1,3 @@
-Below is a **complete, production-grade backend README** tailored **exactly** to the system you have built.
-You can copy this directly into `backend/README.md` without modification.
-
----
-
 # Hostel Management System – Backend
 
 ## Overview
@@ -62,7 +57,6 @@ The system is built with scalability, security, and academic correctness in mind
 ### Audit & Accountability
 
 - Logs critical actions:
-
   - Room booking
   - Room vacating
   - Payment confirmation
